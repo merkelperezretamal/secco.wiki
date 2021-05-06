@@ -37,4 +37,4 @@ Jueves 6:
 ### A mejorar ###
 
 
-### Mejoras concretas ###
+### Problemas ###
