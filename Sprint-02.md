@@ -20,8 +20,12 @@ Martes 27:
 * ¿Algo impide que realicemos la tarea? No hasta el momento.
 Martes 4: 
 * ¿Qué hicimos? Finalizamos la creación de Equipo con su denominación, horómetro y Motor con sus respectivas restricciones.
+* ¿Qué vamos a hacer en los próximos días? Agregar un Compresor a Equipo y desarrollar bien los layouts.
+* ¿Algo impide que realicemos la tarea? Damian: no poder acceder a la nueva version del proyecto a traves de pull o clone.
+Jueves 6: 
+* ¿Qué hicimos? 
 * ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Algo impide que realicemos la tarea?
 
 
 ## Retrospectiva ##
