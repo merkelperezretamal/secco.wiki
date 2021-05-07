@@ -25,16 +25,17 @@ Martes 4:
 * ¿Algo impide que realicemos la tarea? Damian: no poder acceder a la nueva version del proyecto a traves de pull o clone.
 
 Jueves 6: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Agregamos un Compresor a Equipo y desarollamos los layouts.
+* ¿Qué vamos a hacer en los próximos días? Poder acceder todos de forma correcta al repositorio y sus cambios
+* ¿Algo impide que realicemos la tarea? ...
 
 
 ## Retrospectiva ##
 ### Bien ###
-
+Pudimos completar de forma total o parcial mas Issues de las que pretendíamos.
 
 ### A mejorar ###
-
+Conocimiento de Isis.
 
 ### Problemas ###
+...
