@@ -7,7 +7,6 @@ Finalización del sprint: 21/05/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Milestone (Sprint 03) ##
-* Modificacion / Seteo Layouts de Equipo
 * Metodo para calculo de porcentaje de disponibilidad. 
 * ISSUE #16: Alta Compresor 
 * ISSUE #17: Baja Compresor 
